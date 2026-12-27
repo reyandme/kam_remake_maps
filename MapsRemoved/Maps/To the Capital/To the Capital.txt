@@ -1,6 +1,6 @@
-SmallDesc
-A mission by Gogoud (@rTeq)
+SmallDescLIBX
+1
 
-BigDesc
-Second place in the Battle Mission Competition 2009
+BigDescLIBX
+2
 

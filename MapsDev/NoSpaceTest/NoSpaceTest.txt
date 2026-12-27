@@ -1,6 +1,6 @@
-SmallDesc
-For testing bugs in tight spaces
+SmallDescLIBX
+1
 
-BigDesc
-Change middle click to place either recruits or serfs, then fill up the buildings and destroy them
+BigDescLIBX
+2
 

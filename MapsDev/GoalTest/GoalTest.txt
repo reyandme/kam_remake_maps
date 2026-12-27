@@ -1,6 +1,6 @@
-SmallDesc
-Test map for goals
+SmallDescLIBX
+1
 
-BigDesc
-A message will be displayed when the mission starts. If you destroy the storehouse you will win. If you kill the militia you will lose.
+BigDescLIBX
+2
 
