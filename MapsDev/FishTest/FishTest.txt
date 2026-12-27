@@ -1,6 +1,6 @@
-SmallDesc
-A mission designed to test fishing
+SmallDescLIBX
+1
 
-BigDesc
-Fish testing
+BigDescLIBX
+2
 

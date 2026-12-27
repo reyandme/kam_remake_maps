@@ -1,5 +1,5 @@
-SmallDesc
-A mission by Vatrix
+SmallDescLIBX
+4
 
 BigDescLIBX
 1
