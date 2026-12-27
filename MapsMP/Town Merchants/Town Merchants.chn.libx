@@ -58,3 +58,4 @@
 56:([$00FF00]%d[])
 57:[$0000FF]查税[]倒计时（[$00FFFF]%d[]）
 58: %s : [$00FF00]%d[]
+59:抢先通过买卖货物赚到 30 000 枚金币，成为镇上最富有的商人！||开始游戏前请先阅读 Readme PDF。||原始脚本：[$008CFF]Random Lyrics/Randziu[$FFFFFF]，地图：[$008CFF]sado[$FFFFFF]|版本 1.31 制作人员：|- 脚本技术支持：[$008CFF]Diedes、sado[$FFFFFF]|- 问题反馈与创意：[$008CFF]Jomancool55、Alchemist[$FFFFFF]|- 文本与地图更新：[$008CFF]Alchemist[$FFFFFF]||改动列表见 .script 文件。

@@ -1,5 +1,5 @@
-SmallDesc
-A game made by Tef
+SmallDescLIBX
+1
 
 SetSpecial
 

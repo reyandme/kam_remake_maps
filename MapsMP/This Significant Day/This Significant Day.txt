@@ -1,8 +1,8 @@
 Version
 0.94 Beta
 
-SmallDesc
-Created by KaMrat
+SmallDescLIBX
+118
 
 BigDescLIBX
 0

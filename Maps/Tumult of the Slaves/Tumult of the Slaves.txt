@@ -1,8 +1,8 @@
 Version
 0.995 Cosmetic Changes
 
-SmallDesc
-A mission by KaMrat
+SmallDescLIBX
+110
 
 BigDescLIBX
 0

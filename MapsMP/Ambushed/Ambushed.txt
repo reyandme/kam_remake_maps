@@ -1,6 +1,6 @@
-SmallDesc
-Original map from KaM TSK
+SmallDescLIBX
+1
 
-BigDesc
-Prepare your massive army for an epic battle in an open valley.||Original map from Knights and Merchants The Shattered Kingdom
+BigDescLIBX
+2
 

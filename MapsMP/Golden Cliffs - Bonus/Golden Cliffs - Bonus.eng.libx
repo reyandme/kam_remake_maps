@@ -15,3 +15,4 @@
 14:[$%s]%s[] chose to have the Explorers!
 15:[$%s]%s[] chose to have the Survivalists!
 16:[$%s]%s[] chose Engineering!
+17:A land of swamps and forests with plentiful resources divided by golden cliffs.||In this version, each player can choose 1 bonus from 8 available; please refer to the attached readme PDF for further details about the bonuses.||Uses traditional slow building unlock order; this can be changed by editing a single boolean value, named aEnableOldBuildOrder, at the beginning of the script.||Map by koczis12, PDF by Tiank, script by Esthlos.

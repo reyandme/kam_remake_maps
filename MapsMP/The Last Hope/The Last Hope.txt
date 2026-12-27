@@ -1,5 +1,5 @@
-BigDesc
-Help the allied village in the battle against a Tyrant!
+BigDescLIBX
+7
 
 Author
 andreus

@@ -4,8 +4,8 @@ DontTalk
 Version
 1.1 Polish translation fix
 
-SmallDesc
-A mission by DontTalk
+SmallDescLIBX
+106
 
 BigDescLIBX
 0

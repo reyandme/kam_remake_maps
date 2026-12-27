@@ -1,9 +1,9 @@
 Author
 Freshprince
 
-SmallDesc
-A mission by Freshprince
+SmallDescLIBX
+2
 
-BigDesc
-Kill the enemy king to seize control over the land.||Warning: This map is challenging. The AI enemies are strong.
+BigDescLIBX
+3
 

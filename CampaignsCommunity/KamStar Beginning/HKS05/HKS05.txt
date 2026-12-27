@@ -1,5 +1,5 @@
-SmallDesc
-Dodatkowy tekst
+SmallDescLIBX
+100
 
 DifficultyLevels
 mdEasy3,mdNormal,mdHard3

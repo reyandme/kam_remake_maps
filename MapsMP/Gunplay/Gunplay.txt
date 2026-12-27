@@ -4,6 +4,6 @@ andreus & vovets1
 Version
 2
 
-BigDesc
-After main battle you (warrior), your ally and your enemies have only ranged. Nowhere to retreat... But you must fight. Victory or death!
+BigDescLIBX
+1
 

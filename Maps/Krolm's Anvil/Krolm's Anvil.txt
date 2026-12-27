@@ -4,8 +4,8 @@ DontTalk
 Version
 1.3 Ambience Patch
 
-SmallDesc
-A Mission by DontTalk
+SmallDescLIBX
+118
 
 BigDescLIBX
 8

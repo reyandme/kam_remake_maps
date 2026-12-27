@@ -1,5 +1,5 @@
-﻿BigDesc
-Mission 20 from The Shattered Kingdom campaign converted for co-operative by andreus and Lewin.
+﻿BigDescLIBX
+1
 
 SetCoop
 

@@ -4,8 +4,8 @@ DontTalk
 Version
 1.3 Script Fixes
 
-SmallDesc
-A Mission By DontTalk
+SmallDescLIBX
+107
 
 BigDescLIBX
 0

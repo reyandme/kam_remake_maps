@@ -4,8 +4,8 @@ DontTalk
 Version
 1.5 Balance Patch (Easy/Normal difficulty reduced, Hard unchanged)
 
-SmallDesc
-A Mission By DontTalk
+SmallDescLIBX
+112
 
 BigDescLIBX
 6

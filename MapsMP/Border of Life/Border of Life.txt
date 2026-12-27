@@ -4,8 +4,8 @@ DontTalk
 Version
 1.4 Script fixes, Difficulty settings added
 
-SmallDesc
-Coop Mission made by DontTalk
+SmallDescLIBX
+6
 
 BigDescLIBX
 1
