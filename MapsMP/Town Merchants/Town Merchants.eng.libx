@@ -58,3 +58,4 @@ MaxID:58
 56:([$00FF00]%d[])
 57:[$0000FF]Tax check[] in ([$00FFFF]%d[])
 58: %s : [$00FF00]%d[]
+59:Become the richest merchant in the town! Earn 30 000 coins first by trading wares.||Check the Readme PDF before playing.||Original script by [$008CFF]Random Lyrics/Randziu[$FFFFFF]; map by [$008CFF]sado[$FFFFFF]|Version 1.31 credits:|- Technical script support: [$008CFF]Diedes, sado[$FFFFFF]|- Report/ideas: [$008CFF]Jomancool55, Alchemist[$FFFFFF]|- Texts/map updates: [$008CFF]Alchemist[$FFFFFF]||List of changes in .script file.

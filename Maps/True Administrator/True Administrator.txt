@@ -4,8 +4,8 @@ DontTalk
 Version
 1.0 Difficulties added
 
-SmallDesc
-Made by DontTalk
+SmallDescLIBX
+13
 
 BigDescLIBX
 12

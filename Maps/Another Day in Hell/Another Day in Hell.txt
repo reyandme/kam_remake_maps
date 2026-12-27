@@ -1,5 +1,5 @@
-SmallDesc
-A mission by Hellracer
+SmallDescLIBX
+2
 
 BigDescLIBX
 1

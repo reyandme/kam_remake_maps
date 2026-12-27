@@ -1,5 +1,5 @@
-BigDesc
-Maneuver your soldiers around the ruins of a city and use the obstacles to your advantage.||Made by War_Its_Life.||[$74AF78]Normal difficulty[]: Original map|[$5432AA]Hard difficulty[]: Random city
+BigDescLIBX
+1
 
 DifficultyLevels
 mdNormal,mdHard1

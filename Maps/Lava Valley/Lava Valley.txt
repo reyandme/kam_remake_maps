@@ -1,5 +1,5 @@
-SmallDesc
-A mission by Andreus
+SmallDescLIBX
+4
 
 BigDescLIBX
 3

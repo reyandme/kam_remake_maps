@@ -1,5 +1,5 @@
-﻿BigDesc
-Mission 8 from The Shattered Kingdom campaign converted for co-operative by Lewin.
+﻿BigDescLIBX
+1
 
 SetCoop
 

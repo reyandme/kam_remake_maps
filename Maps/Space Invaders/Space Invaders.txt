@@ -1,5 +1,5 @@
-SmallDesc
-A minigame by sado
+SmallDescLIBX
+17
 
 BigDescLIBX
 0

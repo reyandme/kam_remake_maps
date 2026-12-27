@@ -1,8 +1,8 @@
 Version
 0.96 Cosmetic Corrections
 
-SmallDesc
-A mission by KaMrat
+SmallDescLIBX
+109
 
 BigDescLIBX
 1

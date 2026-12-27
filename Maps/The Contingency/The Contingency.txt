@@ -4,8 +4,8 @@ DontTalk
 Version
 2.0 Updated Setup
 
-SmallDesc
-A Fight Mission By DontTalk
+SmallDescLIBX
+6
 
 BigDescLIBX
 2

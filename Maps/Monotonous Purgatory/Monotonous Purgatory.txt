@@ -4,8 +4,8 @@ DontTalk
 Version
 1.0
 
-SmallDesc
-A mission By DontTalk
+SmallDescLIBX
+106
 
 BigDescLIBX
 0

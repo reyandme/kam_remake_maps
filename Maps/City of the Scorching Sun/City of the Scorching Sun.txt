@@ -4,8 +4,8 @@ DontTalk
 Version
 1.6 Caravan Bug fix, Better rewards from caravans, AI behavior improvements (small EQ rate reduction for balance)
 
-SmallDesc
-A Mission by DontTalk
+SmallDescLIBX
+113
 
 BigDescLIBX
 11

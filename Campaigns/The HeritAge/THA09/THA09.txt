@@ -4,8 +4,8 @@ Thunder[Beer][HU]
 Version
 v1.1
 
-BigDesc
-The HeritAge - Mission 09||Created by [$800080]Thunder[HU][]
+BigDescLIBX
+2
 
 PlayableAsSP
 

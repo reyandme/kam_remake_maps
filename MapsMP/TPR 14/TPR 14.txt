@@ -1,5 +1,5 @@
-﻿BigDesc
-Mission 14 from The Peasants Rebellion campaign converted for co-operative by andreus.
+﻿BigDescLIBX
+2
 
 SetCoop
 

@@ -1,5 +1,5 @@
-BigDesc
-Build your empire, equip your army, and let the rivers run red with blood.
+BigDescLIBX
+1
 Author
 andreus and Rayzel
 

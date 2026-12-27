@@ -1,8 +1,8 @@
 Version
 1.0.3
 
-SmallDesc
-New minigame by Dyron
+SmallDescLIBX
+200
 
 BigDescLIBX
 178
